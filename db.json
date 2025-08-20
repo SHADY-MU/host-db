@@ -1,0 +1,630 @@
+{
+    "products" :[
+        {
+            "id":1 ,
+            "image": "https://i.ibb.co/SXjk5J2F/product-1-Eqx8sp-Q9.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 1500 ,
+            "title" : "Camera" ,
+            "discount" : 5 ,
+            "stock" : 10 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+        {
+            "id":2 ,
+            "image": "https://i.ibb.co/DgTXFBjq/product-2-Big-Txgy-V.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 900 ,
+            "title" : "T-shirt" ,
+            "discount" : 30 ,
+            "stock" : 52 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+        {
+            "id":3 ,
+            "image": "https://i.ibb.co/q3tJCR1v/product-3-FX0nrht-F.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 1200 ,
+            "title" : "His lamps" ,
+            "discount" : 8 ,
+            "stock" : 3 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+        {
+            "id":4 ,
+            "image": "https://i.ibb.co/Z6TQx9QH/product-4-7p-Pi-Pj-A1.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 300 ,
+            "title" : "Shose" ,
+            "discount" : 20 ,
+            "stock" : 15 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+        {
+            "id": 5 ,
+            "image": "https://i.ibb.co/x4x1F6R/product-5-DGM0-St3-L.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 300 ,
+            "title" : "remote control plane" ,
+            "discount" : 3 ,
+            "stock" : 2 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+        {
+            "id": 6 ,
+            "image": "https://i.ibb.co/Fb97fmvS/product-6-Bfsq-S1n8.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 300 ,
+            "title" : "Watch" ,
+            "discount" : 9 ,
+            "stock" : 22 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+        {
+            "id": 7 ,
+            "image": "https://i.ibb.co/PGh903Vm/product-7-DCT2d-Zd-R.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 1600 ,
+            "title" : "Dress" ,
+            "discount" : 16 ,
+            "stock" : 31 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+        {
+            "id": 8 ,
+            "image": "https://i.ibb.co/Pvs91jhw/product-8-DL-K-xhq.jpg" ,
+            "category" : "mainStore" ,
+            "price" : 1600 ,
+            "title" : "Curology" ,
+            "discount" : 3 ,
+            "stock" : 40 ,
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        } ,
+
+
+        {
+            "id": 9,
+            "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+            "price": 109.95,
+            "description": "Your perfect pack for everyday use and walks in the forest...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+            "rating": {
+                "rate": 3.9,
+                "count": 120
+            }
+        },
+            {
+            "id": 10,
+            "title": "Mens Casual Premium Slim Fit T-Shirts ",
+            "price": 22.3,
+            "description": "Slim-fitting style, contrast raglan long sleeve...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+            "rating": {
+                "rate": 4.1,
+                "count": 259
+            }
+        },
+        {
+            "id": 11,
+            "title": "Mens Cotton Jacket",
+            "price": 55.99,
+            "description": "Great outerwear jackets for Spring/Autumn/Winter...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+            "rating": {
+                "rate": 4.7,
+                "count": 500
+            }
+        },
+        {
+            "id": 12,
+            "title": "Mens Casual Slim Fit",
+            "price": 15.99,
+            "description": "The color could be slightly different between screen and reality...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+            "rating": {
+                "rate": 2.1,
+                "count": 430
+            }
+        },
+        {
+            "id": 13,
+            "title": "John Hardy Women's Legends Naga Bracelet",
+            "price": 695,
+            "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+            "rating": {
+                "rate": 4.6,
+                "count": 400
+            }
+        },
+        {
+            "id": 14,
+            "title": "Solid Gold Petite Micropave",
+            "price": 168,
+            "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+            "rating": {
+                "rate": 3.9,
+                "count": 70
+            }
+        },
+        {
+            "id": 15,
+            "title": "White Gold Plated Princess",
+            "price": 9.99,
+            "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+            "rating": {
+                "rate": 3,
+                "count": 400
+            }
+        },
+        {
+            "id": 16,
+            "title": "Pierced Owl Rose Gold Plated Earrings",
+            "price": 10.99,
+            "description": "Rose Gold Plated Double Flared Tunnel Plug Earrings...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
+            "rating": {
+                "rate": 1.9,
+                "count": 100
+            }
+        },
+        {
+            "id": 17,
+            "title": "WD 2TB Elements Portable External Hard Drive",
+            "price": 64,
+            "description": "USB 3.0 and USB 2.0 Compatibility Fast data transfers...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+            "rating": {
+                "rate": 3.3,
+                "count": 203
+            }
+        },
+        {
+            "id": 18,
+            "title": "SanDisk SSD PLUS 1TB Internal SSD - SATA III",
+            "price": 109,
+            "description": "Easy upgrade for faster boot up, shutdown, application load...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
+            "rating": {
+                "rate": 2.9,
+                "count": 470
+            }
+        },
+        {
+            "id": 19,
+            "title": "Silicon Power 256GB SSD 3D NAND A55",
+            "price": 109,
+            "description": "3D NAND flash are applied to deliver high transfer speeds...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
+            "rating": {
+                "rate": 4.8,
+                "count": 319
+            }
+        },
+        {
+            "id": 20,
+            "title": "WD 4TB Gaming Drive for PS4",
+            "price": 114,
+            "description": "Expand your PS4 gaming experience, Play anywhere...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
+            "rating": {
+                "rate": 4.8,
+                "count": 400
+            }
+        },
+        {
+            "id": 21,
+            "title": "Acer SB220Q bi 21.5\" Full HD IPS",
+            "price": 599,
+            "description": "21.5 inches Full HD (1920 x 1080) IPS display...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+            "rating": {
+                "rate": 2.9,
+                "count": 250
+            }
+        },
+        {
+            "id": 22,
+            "title": "Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor",
+            "price": 999.99,
+            "description": "49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png",
+            "rating": {
+                "rate": 2.2,
+                "count": 140
+            }
+        },
+        {
+            "id": 23,
+            "title": "BIYLACLESEN Women's 3-in-1 Snowboard Jacket",
+            "price": 56.99,
+            "description": "Detachable Functional Liner: Skin Friendly, Lightweigt and Warm...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+            "rating": {
+                "rate": 2.6,
+                "count": 235
+            }
+        },
+        {
+            "id": 24,
+            "title": "Lock and Love Women's Faux Leather Moto Jacket",
+            "price": 29.95,
+            "description": "Faux leather material for style and comfort / 2 pockets of front...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png",
+            "rating": {
+                "rate": 2.9,
+                "count": 340
+            }
+        },
+        {
+            "id": 25,
+            "title": "Rain Jacket Women Windbreaker Striped",
+            "price": 39.99,
+            "description": "Lightweight perfect for trip or casual wear...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
+            "rating": {
+                "rate": 3.8,
+                "count": 679
+            }
+        },
+        {
+            "id": 26,
+            "title": "MBJ Women's Solid Short Sleeve Boat Neck",
+            "price": 9.85,
+            "description": "Lightweight fabric with great stretch for comfort...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
+            "rating": {
+                "rate": 4.7,
+                "count": 130
+            }
+        },
+        {
+            "id": 27,
+            "title": "Opna Women's Short Sleeve Moisture",
+            "price": 7.95,
+            "description": "100% Polyester, Machine wash, Pre Shrunk for a Great Fit...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+            "rating": {
+                "rate": 4.5,
+                "count": 146
+            }
+        },
+        {
+            "id": 28,
+            "title": "DANVOUY Womens T Shirt Casual Cotton Short",
+            "price": 12.99,
+            "description": "95%Cotton,5%Spandex, Casual, Short Sleeve, Letter Print...",
+            "category": "fakeStore",
+            "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+            "rating": {
+                "rate": 3.6,
+                "count": 145
+            }
+        },
+
+
+
+        {
+            "id": 29,
+            "title": "Essence Mascara Lash Princess",
+            "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+            "category":"dummyStore",
+            "price": 9.99,
+            "discount": 10.48,
+            "stock": 99,
+            "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+        },
+        {
+            "id": 30,
+            "title": "Eyeshadow Palette with Mirror",
+            "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+            "category":"dummyStore",
+            "price": 19.99,
+            "discount": 18.19,
+            "stock": 34,
+            "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+        },
+        {
+            "id": 31,
+            "title": "Powder Canister",
+            "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+            "category":"dummyStore",
+            "price": 14.99,
+            "discount": 9.84,
+            "stock": 89,
+            "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+        },
+        {
+            "id": 32,
+            "title": "Red Lipstick",
+            "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+            "category":"dummyStore",
+            "price": 12.99,
+            "discount": 12.16,
+            "stock": 91,
+            "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp"
+        },
+        {
+            "id": 33,
+            "title": "Red Nail Polish",
+            "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+            "category":"dummyStore",
+            "price": 8.99,
+            "discount": 11.44,
+            "stock": 79,
+            "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp"
+        },
+        {
+            "id": 34,
+            "title": "Calvin Klein CK One",
+            "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+            "category":"dummyStore",
+            "price": 49.99,
+            "discount": 1.89,
+            "stock": 29,
+            "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+        },
+        {
+            "id": 35,
+            "title": "Chanel Coco Noir Eau De",
+            "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+            "category":"dummyStore",
+            "price": 129.99,
+            "discount": 16.51,
+            "stock": 58,
+            "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp"
+        },
+        {
+            "id": 36,
+            "title": "Dior J'adore",
+            "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+            "category":"dummyStore",
+            "price": 89.99,
+            "discount": 14.72,
+            "stock": 98,
+            "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp"
+        },
+        {
+            "id": 37,
+            "title": "Dolce Shine Eau de",
+            "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+            "category":"dummyStore",
+            "price": 69.99,
+            "discount": 0.62,
+            "stock": 4,
+            "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp"
+        },
+        {
+            "id": 38,
+            "title": "Gucci Bloom Eau de",
+            "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+            "category":"dummyStore",
+            "price": 79.99,
+            "discount": 14.39,
+            "stock": 91,
+            "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp"
+        },
+        {
+            "id": 39,
+            "title": "Annibale Colombo Bed",
+            "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+            "category":"dummyStore",
+            "price": 1899.99,
+            "discount": 8.57,
+            "stock": 88,
+            "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+        },
+        {
+            "id": 40,
+            "title": "Annibale Colombo Sofa",
+            "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+            "category":"dummyStore",
+            "price": 2499.99,
+            "discount": 14.4,
+            "stock": 60,
+            "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
+        },
+        {
+            "id": 41,
+            "title": "Bedside Table African Cherry",
+            "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+            "category":"dummyStore",
+            "price": 299.99,
+            "discount": 19.09,
+            "stock": 64,
+            "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp"
+        },
+        {
+            "id": 42,
+            "title": "Knoll Saarinen Executive Conference Chair",
+            "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+            "category":"dummyStore",
+            "price": 499.99,
+            "discount": 2.01,
+            "stock": 26,            "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+        },
+        {
+            "id": 43,
+            "title": "Wooden Bathroom Sink With Mirror",
+            "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+            "category":"dummyStore",
+            "price": 799.99,
+            "discount": 8.8,
+            "stock": 7,
+            "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp"
+        },
+        {
+            "id": 44,
+            "title": "Apple",
+            "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+            "category":"dummyStore",
+            "price": 1.99,
+            "discount": 12.62,
+            "stock": 8,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp"
+        },
+        {
+            "id": 45,
+            "title": "Beef Steak",
+            "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+            "category":"dummyStore",
+            "price": 12.99,
+            "discount": 9.61,
+            "stock": 86,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp"
+        },
+        {
+            "id": 46,
+            "title": "Cat Food",
+            "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+            "category":"dummyStore",
+            "price": 8.99,
+            "discount": 9.58,
+            "stock": 46,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp"
+        },
+        {
+            "id": 47,
+            "title": "Chicken Meat",
+            "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+            "category":"dummyStore",
+            "price": 9.99,
+            "discount": 13.7,
+            "stock": 97,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp"
+        },
+        {
+            "id": 48,
+            "title": "Cooking Oil",
+            "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+            "category":"dummyStore",
+            "price": 4.99,
+            "discount": 9.33,
+            "stock": 10,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp"
+        },
+        {
+            "id": 49,
+            "title": "Cucumber",
+            "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+            "category":"dummyStore",
+            "price": 1.49,
+            "discount": 0.16,
+            "stock": 84,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp"
+        },
+        {
+            "id": 50,
+            "title": "Dog Food",
+            "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+            "category":"dummyStore",
+            "price": 10.99,
+            "discount": 10.27,
+            "stock": 71,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp"
+        },
+        {
+            "id": 51,
+            "title": "Eggs",
+            "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+            "category":"dummyStore",
+            "price": 2.99,
+            "discount": 11.05,
+            "stock": 9,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp"
+        },
+        {
+            "id": 52,
+            "title": "Fish Steak",
+            "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+            "category":"dummyStore",
+            "price": 14.99,
+            "discount": 4.23,
+            "stock": 74,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp"
+        },
+        {
+            "id": 53,
+            "title": "Green Bell Pepper",
+            "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+            "category":"dummyStore",
+            "price": 1.29,
+            "discount": 0.16,
+            "stock": 33,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+        },
+        {
+            "id": 54,
+            "title": "Green Chili Pepper",
+            "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+            "category":"dummyStore",
+            "price": 0.99,
+            "discount": 1,
+            "stock": 3,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp"
+        },
+        {
+            "id": 55,
+            "title": "Honey Jar",
+            "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+            "category":"dummyStore",
+            "price": 6.99,
+            "discount": 14.4,
+            "stock": 34,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp"
+        },
+        {
+            "id": 56,
+            "title": "Ice Cream",
+            "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+            "category":"dummyStore",
+            "price": 5.49,
+            "discount": 8.69,
+            "stock": 27,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp"
+        },
+        {
+            "id": 57,
+            "title": "Juice",
+            "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+            "category":"dummyStore",
+            "price": 3.99,
+            "discount": 12.06,
+            "stock": 50,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp"
+        },
+        {
+            "id": 58,
+            "title": "Kiwi",
+            "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+            "category":"dummyStore",
+            "price": 2.49,
+            "discount": 15.22,
+            "stock": 99,
+            "image": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp"
+            }
+
+
+    ]
+}
